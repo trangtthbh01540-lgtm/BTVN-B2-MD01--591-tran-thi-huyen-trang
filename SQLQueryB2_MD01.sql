@@ -1,0 +1,6 @@
+SELECT TOP (1000) [ID]
+      ,[Name]
+      ,[Age]
+      ,[Address]
+      ,[Salary]
+  FROM [COMPANY].[dbo].[Customers]
